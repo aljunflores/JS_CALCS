@@ -1,0 +1,33 @@
+body{
+    background-color: gray;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    height:100vh
+}
+.container{
+    background-color: skyblue;
+    padding:30px 40px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 0px rgba(0, 0, 0, 0.2);
+}
+label{
+    display:block;
+    margin-bottom:5px;
+    color: #0e0d0d;
+}
+.input-group{
+    margin-bottom: 15px;
+}
+input[type="text"]{
+    width:calc(100%-20px);
+    border:1px solid #ccc;
+    border-radius:5px;
+    padding:10px;
+
+}
+h1{
+    color:#0e0d0d;
+    margin-bottom: 20px;
+}
